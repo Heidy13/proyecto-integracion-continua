@@ -1,0 +1,17 @@
+version: 2.1
+
+jobs:
+  integrate:
+    machine:
+      image: ubuntu-2204:current
+    steps:
+      - checkout
+      - run:
+          name: Validar plataforma de contenedores
+          command: bash ci/validar.sh
+          no_output_timeout: 10m
+
+workflows:
+  ci:
+    jobs:
+      - integrate
