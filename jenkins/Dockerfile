@@ -11,4 +11,5 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends docker-ce-cli docker-compose-plugin \
     && rm -rf /var/lib/apt/lists/* \
     && docker compose version
+    RUN git config --system --add safe.directory '*'
 USER jenkins
