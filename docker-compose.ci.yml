@@ -1,0 +1,6 @@
+services:
+  app:
+    container_name: !reset null
+    ports: !reset []
+  db:
+    container_name: !reset null
